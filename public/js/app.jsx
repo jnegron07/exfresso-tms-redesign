@@ -2,14 +2,14 @@
 
 function App() {
   const [route, setRoute] = useState(() => {
-    const h = (window.location.hash || '#findings').replace('#','');
-    return h || 'findings';
+    const h = (window.location.hash || '#dashboard').replace('#','');
+    return h || 'dashboard';
   });
 
   useEffect(() => {
     const onHash = () => {
-      const h = (window.location.hash || '#findings').replace('#','');
-      setRoute(h || 'findings');
+      const h = (window.location.hash || '#dashboard').replace('#','');
+      setRoute(h || 'dashboard');
     };
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
@@ -37,7 +37,7 @@ function App() {
     reports:  { title:'Reports',             subtitle:'Funnel · Ops metrics',             breadcrumb:['Back office','Reports'],            Page: ReportsPage },
   };
 
-  const m = pageMeta[route] || pageMeta.findings;
+  const m = pageMeta[route] || pageMeta.dashboard;
 
   const headerActions =
     route === 'shipments' || route === 'dashboard' ? <Button variant="primary" icon="add">New shipment</Button> :

@@ -4,7 +4,6 @@ const NAV_GROUPS = [
   {
     label: 'Operations',
     items: [
-      { id:'findings',  href:'#findings',  label:'Audit',          icon:'rule' },
       { id:'dashboard', href:'#dashboard', label:'Dashboard',      icon:'space_dashboard' },
       { id:'flow',      href:'#flow',      label:'Transport Flow', icon:'swap_horiz', badge:'new' },
       { id:'shipments', href:'#shipments', label:'Shipments',      icon:'local_shipping' },
